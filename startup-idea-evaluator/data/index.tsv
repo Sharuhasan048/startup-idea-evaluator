@@ -1,0 +1,7 @@
+File	Sector_Scope	Record_Count	Key_Themes
+saas_b2b.tsv	B2B SaaS, Enterprise Software, SMB Tools, Cloud & Ops	14	Services disguised as SaaS, buyer vs user mismatch, incumbent bundling, premature scaling
+fintech_crypto.tsv	FinTech, Payments, Lending, Neobanks, Crypto & Exchanges	14	Regulatory shutdowns, negative unit economics, fraud/governance, custody risk
+consumer_social.tsv	Consumer Social, Messaging, Video, Audio, Creator & Media	14	Winner-take-all network effects, viral decay, content costs, moderation & monetization failure
+ecommerce_marketplace.tsv	E-Commerce, Quick Commerce, Food Delivery, Marketplaces, Co-Working	14	Negative contribution margin, route density, supply-demand liquidity, premature expansion
+hardware_robotics_mobility.tsv	Hardware, Consumer Devices, Robotics, Autonomous Vehicles, CleanTech	14	BOM cost traps, manufacturing delays, capital intensity, regulatory safety halts
+healthtech_edtech_ai.tsv	AI Agents, DevTools, HealthTech, BioTech, EdTech	15	Fake AI/human-in-the-loop, Big Tech acqui-hires, clinical/regulatory barriers, debt-fueled growth
